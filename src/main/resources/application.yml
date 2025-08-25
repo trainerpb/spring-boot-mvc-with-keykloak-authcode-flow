@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: mvc-sso-authcode-flow
+  security:
+    oauth2:
+      client:
+        registration:
+          keycloak:
+            client-id: app-1
+            client-secret: Ls33ZZIVJFllthv6TgnVRiIwuoMC4oes
+            scope: openid,profile,email
+            redirect-uri: "{baseUrl}/login/oauth2/code/keycloak"
+            authorization-grant-type: authorization_code
+            provider: keycloak
+        provider:
+          keycloak:
+            issuer-uri: http://localhost:8080/realms/spring-boot-security-oauth2-tutorial
+
+server:
+  port: 8081
+

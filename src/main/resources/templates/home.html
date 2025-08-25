@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+    <header>
+        <h1>Welcome to the Home Page
+        </h1>
+        <nav>
+            <a th:href="@{/}">Home</a>
+            <a th:href="@{/about}">About</a>
+            <a th:href="@{/contact}">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h1>
+
+
+                <span th:text="${name}">Default Welcome Message</span>
+            </h1>
+            <h2>Introduction</h2>
+            <p>This is the home page of our website. Here you can find the latest updates and news.</p>
+        </section>
+        <section>
+            <h2>Latest News</h2>
+            <ul>
+                <li>News Item 1</li>
+                <li>News Item 2</li>
+                <li>News Item 3</li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Your Company. All rights reserved.</p>
+    </footer>
+</body>
+</html>
